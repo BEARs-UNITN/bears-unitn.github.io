@@ -10,7 +10,7 @@ sections:
       title: MedicinAI
       heading_level: h1
       numbered: false
-      text: A cycle of seminars and an international workshop on artificial intelligence in medicine, from clinical data integration to decision support, trust and regulation. Organized by the BEAR group. [Visit the event website ↗](https://sites.google.com/unitn.it/medicinai)
+      text: A cycle of three seminars and an international workshop on AI in medicine organized by Paolo Giorgini, Selene Tomassini and Letizia Girardi, from clinical data integration to decision support, trust and regulation. [Visit the event website ↗](https://sites.google.com/unitn.it/medicinai)
       items:
         - name: "Seminar I · AI and Clinical Data: From Fragmentation to a Unified Vision"
           url: https://sites.google.com/unitn.it/medicinai/cycle-of-seminars
@@ -26,7 +26,7 @@ sections:
           topics: [25 Nov 2025, Seminar]
         - name: "Workshop · AI and Decision Support in Healthcare: From Data to Clinical Impact"
           url: https://sites.google.com/unitn.it/medicinai/one-day-workshop
-          description: Prof. Henning Müller, HES-SO & University of Geneva, and Prof. Katja Bühler, VRVis Vienna Research Center for Visual Computing
+          description: Prof. Henning Müller, HES-SO & University of Geneva, and Dr. Katja Bühler, VRVis Vienna Research Center for Visual Computing
           topics: [4 Dec 2025, International workshop]
     design:
       spacing:

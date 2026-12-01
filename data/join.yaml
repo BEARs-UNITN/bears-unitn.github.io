@@ -8,7 +8,7 @@ tracks:
     #   url: https://...
     #   deadline: 2026-12-01
     calls: []
-    empty: There are no open calls at the moment. New positions are announced in our news.
+    empty: There are no open calls at the moment.
   - title: Spontaneous applications
     text: "No open call that fits? Send us a spontaneous application for PhD, research assistant or postdoc roles. Please include:"
     checklist:
@@ -22,7 +22,7 @@ tracks:
     form_url: ""
     subject: "[BEAR] Spontaneous application – "
   - title: Thesis projects
-    text: Bachelor's and Master's students at the University of Trento can do their thesis with us on AI for medicine, from methods to clinical applications. Write to us with your study programme and the topics you like.
+    text: Bachelor's and Master's students can do their theses with us on AI for medicine, from methods to clinical applications. Write to us with your study programme and the topics you like.
     cta: Ask about a thesis
     form_url: ""
     subject: "[BEAR] Thesis project – "
@@ -30,13 +30,15 @@ tracks:
       text: See available theses
       url: /join/#theses
   - title: Visiting & collaborations
-    text: We welcome visiting PhD students and researchers, and collaborations with clinical partners, hospitals and companies working on medical data.
+    text: We welcome visiting students and researchers, and collaborations with clinical partners, hospitals and companies working on medical data.
     cta: Propose a collaboration
     form_url: ""
     subject: "[BEAR] Collaboration – "
 location_title: Where we are
 address:
-  - BEAR group, University of Trento
+  - BEAR Group
+  - Department of Information Engineering and Computer Science
+  - University of Trento
   - Via Sommarive, 9
   - 38123 Povo (TN), Italy
 map_url: https://maps.google.com/?q=Via+Sommarive+9+Povo+Trento

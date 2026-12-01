@@ -8,17 +8,17 @@ sections:
     id: section-hero
     content:
       announcement:
-        text: "New MSc thesis topics are online."
+        text: "New thesis topics are online!"
         link:
-          text: "See the topics"
+          text: "See them"
           url: "/join/#theses"
       title: "**B**iomedicine, **E**ngineering & **A**I **R**esearch Group"
-      text: "We design AI-based clinical decision support systems at the University of Trento: models that learn from medical images, clinical and biological data to make diagnosis faster, more accurate and more personal."
+      text: "We are the BEAR Group and we are expert in designing and developing AI systems that process and analyze medical images alongside clinical and biological data to support diagnosis, prognosis, and treatment planning."
       primary_action:
         text: Meet the team
         url: /people/
       secondary_action:
-        text: Thesis topics
+        text: Discover the thesis topics
         url: /join/#theses
     design:
       spacing:
@@ -32,7 +32,7 @@ sections:
           description: Members
           url: /people/
         - count: theses
-          description: Open MSc theses
+          description: Open theses
           url: /join/#theses
         - count: clinical
           description: Clinical partners
@@ -47,9 +47,9 @@ sections:
       subtitle: About
       title: Why we do it
       text: |
-        We are the **BEAR group** (Biomedicine, Engineering & AI Research) at the Department of Information Engineering and Computer Science (DISI), University of Trento. We plan, design and develop **AI-based clinical decision support systems**.
+        Medical images are interpreted alongside clinical histories, prior examinations, and other patient data. Bringing that information together can be time-consuming, especially when examinations are incomplete or when findings need to be compared over time.
 
-        Our goal is to **reduce** diagnostic delays, doctors' workload and the risk of cognitive biases, and to **increase** diagnostic accuracy, access to care and support in complex decisions. In practice, this means standardizing image interpretation, reducing variability between diagnoses, making sure critical findings are consistently reported, and building the foundation for personalized therapeutic strategies and more targeted patient management.
+        At the University of Trento’s Department of Information Engineering and Computer Science (DISI), we design and develop **AI-based clinical decision support systems** to help clinicians identify and document relevant imaging findings and assess how disease changes over time. Our goal is to reduce diagnostic delays, ease clinicians’ workload, and mitigate the risk of cognitive bias. We also aim to improve diagnostic accuracy, make access to care more equitable, and support healthcare professionals in making complex clinical decisions.
     design:
       spacing:
         padding: ["6rem", 0, "2rem", 0]
@@ -59,34 +59,34 @@ sections:
     content:
       title: What we work on
       subtitle: Research
-      text: Six research lines in medical imaging, from methods to clinical impact. Each one comes with open MSc thesis topics.
+      text: Several research lines in medical imaging, from methodology to clinical impact. Each one comes with open thesis topics.
       columns: 2
       items:
         - name: Multimodal learning
-          description: Combining complementary imaging modalities, clinical and biological data into robust and interpretable models, even when some acquisitions are missing or corrupted.
-          topics: [MRI · CT · PET, Clinical data, Missing data]
+          description: Combining complementary imaging modalities with clinical and biological data to develop robust and interpretable models, even when some scans are missing or degraded.
+          topics: [Clinical and imaging data, Missing and degraded data, Diagnostic imaging]
           theses: [multimodal-fusion, missing-modality-reconstruction]
-        - name: Generative AI for medical imaging
-          description: Generating anatomically plausible medical images conditioned on disease and treatment, to augment data and simulate clinical scenarios.
-          topics: [Diffusion models, Image synthesis]
+        - name: Generative AI
+          description: Generating anatomically plausible images under specified disease or treatment conditions to augment datasets and simulate clinical scenarios.
+          topics: [Data augmentation, Image generation and synthesis]
           theses: [clinically-conditioned-generation]
         - name: Disease progression & prognosis
-          description: Forecasting how a disease evolves from longitudinal scans and combining diagnosis with prognostic prediction for personalized care.
+          description: Forecasting disease progression from longitudinal data and combining these forecasts with diagnostic findings to inform personalized care.
           topics: [Longitudinal data, Forecasting, Prognosis]
           theses: [disease-progression-forecasting]
         - name: Trustworthy & explainable AI
-          description: Systems that recognise low-quality inputs and uncertain cases, and that explain their outputs with reports grounded in visual evidence.
-          topics: [Quality control, Uncertainty, Vision-language]
+          description: Detecting poor-quality inputs, flagging uncertain predictions, and linking statements in generated reports to the image regions that support them.
+          topics: [Quality control, Uncertainty estimation, Visual grounding]
           theses: [quality-awareness, image-to-text-grounding]
         - name: Multi-task learning
-          description: Detection, segmentation, classification, characterization and report generation from volumetric imaging data, learned together in a single model.
-          topics: [Volumetric imaging, Segmentation, Report generation]
+          description: Investigating how a single model can learn related tasks from volumetric images, including detection, segmentation, classification, and report generation.
+          topics: [3D image analysis, Volume estimation and rendering]
           theses: [multi-task-learning]
         - name: Agentic AI
-          description: Autonomous AI agents that plan, use tools and collaborate to support clinical workflows, from data retrieval to multi-step diagnostic reasoning, with attention to reliability and systemic risks.
-          topics: [LLM agents, Multi-agent systems, Clinical workflows]
+          description: Assessing how AI agents can retrieve relevant information, coordinate specialized tools, and assist with multi-step clinical tasks.
+          topics: [LLM agents, Multi-agent systems]
       domains_title: Clinical partners
-      domains: [Neurology, Neurosurgery, Neuroradiology, Radiology, Ophthalmology, Vascular Surgery, Internal Medicine, Medical Physics]
+      domains: [Internal Medicine, Maxillofacial Surgery, Medical Physics, Nephrology and Dialysis, Neurology, Neuroradiology, Neurosurgery, Obstetrics and Gynecology, Ophthalmology, Radiology, Vascular Surgery]
     design:
       spacing:
         padding: ["6rem", 0, "6rem", 0]
@@ -125,9 +125,9 @@ sections:
       subtitle: Join us
       title: Work with us
       text: |
-        We are always happy to hear from motivated people interested in AI for medicine: **open positions**, **spontaneous applications** for PhD and postdoc roles, **MSc thesis projects** for UniTn students, **visiting researchers** and **clinical collaborations** with hospitals and companies.
+        Interested in AI for medicine? Explore our **open positions** and **thesis projects**. We also welcome **applications for PhD and postdoc positions outside advertised calls**, inquiries from **visiting researchers**, and proposals for **clinical and industrial collaborations**.
       link:
-        text: Open positions & theses
+        text: Open positions, available theses & EoI
         url: /join/
     design:
       spacing:

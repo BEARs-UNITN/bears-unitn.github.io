@@ -59,18 +59,18 @@ footer:
     url: /join/#theses
     weight: 25
   - parent: About
-    name: Open positions
+    name: Open Positions
     url: /join/
     weight: 30
   - parent: About
-    name: News & awards
+    name: News & Awards
     url: /news/
     weight: 40
 
   - name: Location
     weight: 30
   - parent: Location
-    name: Via Sommarive, 9 - Povo (TN)
+    name: Via Sommarive, 9 - 38123 Povo (TN), Italy
     url: https://maps.google.com/?q=Via+Sommarive+9+Povo+Trento
     weight: 10
   - parent: Location

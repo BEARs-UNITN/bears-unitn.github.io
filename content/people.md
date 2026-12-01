@@ -7,11 +7,11 @@ sections:
     content:
       subtitle: People
       title: The team
-      text: Faculty and PhD students of the BEAR group.
+      text: Faculty and PhD Students of the BEAR Group.
       user_groups:
         - name: Faculty
           subgroups:
-            - Full Professor
+            - Full Professors
             - Assistant Professors
         - PhD Students
     design:
@@ -24,9 +24,9 @@ sections:
       subtitle: Collaborations
       title: Who we work with
       text: |
-        Our research is carried out together with the clinical units of the Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT) and with academic partners from other groups and universities.
+        We collaborate with clinical teams at the Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT) and with researchers at other universities and research institutions to develop AI systems for clinical decision support.
       link:
-        text: See our collaborations
+        text: See our active collaborations
         url: /collaborations/
     design:
       spacing:
