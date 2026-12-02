@@ -1,5 +1,5 @@
 {{ $branding := partialCached "functions/get_branding" . "branding" }}
-{{- $logo_height := site.Params.hugoblox.footer.logo_height | default 48 -}}
+{{- $logo_height := site.Params.hugoblox.footer.logo_height | default 42 -}}
 {{ $logo := partialCached "functions/get_logo" (dict "constraint" "max_height" "size" $logo_height) "footer_logo" }}
 {{- $show_logo := site.Params.hugoblox.footer.show_logo | default true -}}
 {{- $show_title := site.Params.hugoblox.footer.show_title | default true -}}
