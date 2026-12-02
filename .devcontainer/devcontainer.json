@@ -1,6 +1,17 @@
 {
   "name": "HugoBlox Codespace",
-  "image": "ghcr.io/HugoBlox/hugo-blox-dev:hugo0.159.2",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+"features": {
+  "ghcr.io/devcontainers/features/hugo:1": {
+    "version": "0.159.2",
+    "extended": true
+  },
+  "ghcr.io/devcontainers/features/node:2": {
+    "version": "20",
+    "pnpmVersion": "10.14.0"
+  },
+  "ghcr.io/devcontainers/features/go:1": {}
+},
   "updateContentCommand": "pnpm install --frozen-lockfile --prefer-offline",
   "postCreateCommand": "pnpm --version && hugo version",
   "customizations": {

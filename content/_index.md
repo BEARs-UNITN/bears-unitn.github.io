@@ -13,7 +13,7 @@ sections:
           text: "See them"
           url: "/join/#theses"
       title: "**B**iomedicine, **E**ngineering & **A**I **R**esearch Group"
-      text: "We are the BEAR Group and we are expert in designing and developing AI systems that process and analyze medical images alongside clinical and biological data to support diagnosis, prognosis, and treatment planning."
+      text: "We are **BEAR**, the **B**iomedicine, **E**ngineering & **A**I **R**esearch Group, and we are expert in designing and developing AI systems that process and analyze medical images alongside clinical and biological data to support diagnosis, prognosis, and treatment planning."
       primary_action:
         text: Meet the team
         url: /people/
@@ -86,7 +86,7 @@ sections:
           description: Assessing how AI agents can retrieve relevant information, coordinate specialized tools, and assist with multi-step clinical tasks.
           topics: [LLM agents, Multi-agent systems]
       domains_title: Clinical partners
-      domains: [Internal Medicine, Maxillofacial Surgery, Medical Physics, Nephrology and Dialysis, Neurology, Neuroradiology, Neurosurgery, Obstetrics and Gynecology, Ophthalmology, Radiology, Vascular Surgery]
+      domains: [Breast Imaging and Mammography Screening, Internal Medicine, Maxillofacial Surgery, Medical Physics, Nephrology and Dialysis, Neurology, Neuroradiology, Neurosurgery, Obstetrics and Gynecology, Ophthalmology, Radiology, Vascular Surgery]
     design:
       spacing:
         padding: ["6rem", 0, "6rem", 0]

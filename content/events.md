@@ -10,7 +10,7 @@ sections:
       title: MedicinAI
       heading_level: h1
       numbered: false
-      text: A cycle of three seminars and an international workshop on AI in medicine organized by Paolo Giorgini, Selene Tomassini and Letizia Girardi, from clinical data integration to decision support, trust and regulation. [Visit the event website ↗](https://sites.google.com/unitn.it/medicinai)
+      text: A cycle of three seminars and an international workshop on AI in medicine organized by [Paolo Giorgini](/authors/paolo-giorgini/), [Selene Tomassini](/authors/selene-tomassini/) and [Letizia Girardi](/authors/letizia-girardi/), from clinical data integration to decision support, trust and regulation. [Visit the event website ↗](https://sites.google.com/unitn.it/medicinai)
       items:
         - name: "Seminar I · AI and Clinical Data: From Fragmentation to a Unified Vision"
           url: https://sites.google.com/unitn.it/medicinai/cycle-of-seminars

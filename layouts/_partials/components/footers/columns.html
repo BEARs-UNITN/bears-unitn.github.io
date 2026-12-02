@@ -1,5 +1,5 @@
 {{ $branding := partialCached "functions/get_branding" . "branding" }}
-{{- $logo_height := site.Params.hugoblox.footer.logo_height | default 36 -}}
+{{- $logo_height := site.Params.hugoblox.footer.logo_height | default 48 -}}
 {{ $logo := partialCached "functions/get_logo" (dict "constraint" "max_height" "size" $logo_height) "footer_logo" }}
 {{- $show_logo := site.Params.hugoblox.footer.show_logo | default true -}}
 {{- $show_title := site.Params.hugoblox.footer.show_title | default true -}}
@@ -21,6 +21,7 @@
           {{ else }}
             <img
               decoding="async"
+              style="height: {{ $logo_height }}px; width: auto;"
               width="{{ .Width }}"
               height="{{ .Height }}"
               src="{{ .RelPermalink }}"
@@ -64,11 +65,13 @@
                   {{ $childMenuItem.Name }}
                 </a>
                 {{ if eq $childMenuItem.URL "https://www.unitn.it/" }}
-  {{ with resources.Get "media/logo/unitn-logo-en.png" }}
-    <img src="{{ .RelPermalink }}" alt="University of Trento"
-         style="display: block; width: 300px; max-width: 100%; height: auto; margin-top: 20px;">
-  {{ end }}
-{{ end }}
+                  {{ with resources.Get "media/logo/unitn-disi.png" }}
+                    {{ $logo := .Resize "440x" }}
+                    <img src="{{ $logo.RelPermalink }}" alt="University of Trento and Department of Information Engineering and Computer Science (DISI)"
+                         width="{{ $logo.Width }}" height="{{ $logo.Height }}"
+                         style="display: block; width: 180px; max-width: 100%; height: auto; margin-top: 20px;">
+                  {{ end }}
+                {{ end }}
               </li>
               {{ end }}
             </ul>

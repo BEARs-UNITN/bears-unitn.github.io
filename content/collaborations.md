@@ -12,6 +12,10 @@ sections:
       numbered: false
       text: We collaborate with clinical teams at the [Azienda Sanitaria Universitaria Integrata del Trentino (ASUIT)](https://www.asuit.tn.it/) on research in AI-based clinical decision support.
       items:
+        - name: Breast Imaging and Mammography Screening
+          url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-radiologia-senologica-e-screening-mammografico-trento
+          description: Dr. Marvi Valentini & colleagues
+          topics: [Trento]
         - name: Internal Medicine
           url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-medicina-interna-trento
           description: Prof. Vito Racanelli & colleagues
@@ -27,10 +31,10 @@ sections:
         - name: Nephrology and Dialysis
           url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-multizonale-nefrologia-e-dialisi
           description: Prof. Yuri Battaglia & colleagues
-          topics: [Trento]
+          topics: [Trento, Rovereto, Arco, Borgo Valsugana, Cavalese, Cles, Tione]
         - name: Neurology
           url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-neurologia-rovereto
-          description: Dr. Mariachiara Malaguti & colleagues
+          description: Dr. Maria Chiara Malaguti & colleagues
           topics: [Rovereto]
         - name: Neuroradiology
           url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-neuroradiologia-trento
@@ -41,7 +45,7 @@ sections:
           description: Prof. Silvio Sarubbo & colleagues
           topics: [Trento]
         - name: Obstetrics and Gynecology
-          url: https://asuit.tn.it/entita-organizzative/unita-operativa-ostetricia-e-ginecologia-rovereto
+          url: https://www.asuit.tn.it/entita-organizzative/unita-operativa-ostetricia-e-ginecologia-rovereto
           description: Prof. Rosa Maria Laterza & colleagues
           topics: [Rovereto]
         - name: Ophthalmology
@@ -64,12 +68,12 @@ sections:
     id: collaborators
     content:
       subtitle: Collaborators
-      title: Active academic collaborations
+      title: Active technical collaborations
       text: We collaborate with researchers at other universities and research institutions to co-author papers, jointly manage research projects, and organize special issues and conference sessions.
       numbered: false
       items:
         - name: Katja Bühler
-          url: https://www.vrvis.at/
+          url: https://www.vrvis.at/ueber-uns/team/infos/buehler-katja
           description: Scientific Director and Head of Biomedical Image Informatics, VRVis Vienna Research Center for Visual Computing
           topics: [Vienna]
         - name: Ali Dewan
@@ -80,6 +84,10 @@ sections:
           url: https://www.univpm.it/Entra/Ingegneria_1/docname/idsel/959/docname/ALESSANDRO%20GALDELLI
           description: Assistant Professor, Università Politecnica delle Marche
           topics: [Ancona]
+        - name: Edoardo Lamon
+          url: https://webapps.unitn.it/du/it/Persona/PER0263728/Curriculum
+          description: Assistant Professor, University of Trento
+          topics: [Trento]
         - name: Aldo Marzullo
           url: https://www.deib.polimi.it/eng/people/details/1609148
           description: Researcher, Politecnico di Milano
@@ -89,7 +97,7 @@ sections:
           description: Full Professor, University of Trento
           topics: [Trento]
         - name: Sara Moccia
-          url: https://orcid.org/0000-0002-4494-8907
+          url: https://iblm21.unich.it/home-moccia-sara-21596
           description: Associate Professor, Università degli Studi "G. d'Annunzio" Chieti-Pescara
           topics: [Chieti-Pescara]
         - name: Henning Müller
